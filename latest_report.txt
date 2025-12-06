@@ -1,0 +1,3 @@
+Total packets: 2
+Anomalies detected: 0
+
